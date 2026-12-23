@@ -1,0 +1,8 @@
+{
+  "name": "Remix A.B.M Transportadora - Controle de Pátio",
+  "description": "Sistema de controle de entrada e saída de veículos com vagas numeradas de 1 a 1000, salvamento automático e relatórios em PDF.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

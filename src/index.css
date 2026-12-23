@@ -1,0 +1,75 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --color-brand: #0f7a47;
+  --color-brand-hover: #0c653a;
+  --color-brand-soft: #eaf6f0;
+  --color-canvas: #f4f5f7;
+  --color-surface: #ffffff;
+  --color-hairline: #e6e8ec;
+  --color-accent-blue: #2589d8;
+}
+
+@layer base {
+  html,
+  body {
+    background-color: #f4f5f7;
+    color: #111827;
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.cargo-hatch {
+  background-color: #ffffff;
+  background-image: repeating-linear-gradient(
+    -45deg,
+    rgba(148, 163, 184, 0.08),
+    rgba(148, 163, 184, 0.08) 6px,
+    transparent 6px,
+    transparent 13px
+  );
+}
+
+.cargo-hatch-occupied {
+  background-color: #fcfdfd;
+  background-image: repeating-linear-gradient(
+    -45deg,
+    rgba(15, 122, 71, 0.045),
+    rgba(15, 122, 71, 0.045) 5px,
+    transparent 5px,
+    transparent 12px
+  );
+}
+
+.cargo-hatch-selected {
+  background-color: #f4fafe;
+  background-image: repeating-linear-gradient(
+    -45deg,
+    rgba(37, 137, 216, 0.07),
+    rgba(37, 137, 216, 0.07) 5px,
+    transparent 5px,
+    transparent 12px
+  );
+}
+
+.route-dashed {
+  background-image: repeating-linear-gradient(
+    90deg,
+    #d1d5db 0,
+    #d1d5db 5px,
+    transparent 5px,
+    transparent 10px
+  );
+}
+
+.mix-blend-truck {
+  mix-blend-mode: multiply;
+}
